@@ -105,7 +105,7 @@
 作者简介：
 * 1、阿里云MVP（http://t.cn/Rnabwgy）;
 * 2、CSDN博客专家、CSDN2013年、2016年博客征文大赛特等奖得主；
-CSDN博客地址：blog.csdn.net/laoyang360；
+[铭毅天下CSDN博客](blog.csdn.net/laoyang360)；
 CSDN博客排名：前700，阅读量1500000+；
 其中，《深入详解Elasitcsearch》专栏阅读量500000+；
 * 3、Elasticsearch中文社区（www.elasticsearch.cn）Elastic日报责任编辑；
