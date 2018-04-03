@@ -116,7 +116,7 @@
 > 自由不是你想干什么就干什么；而是你不想干什么就有能力不干什么！
 
 
-![和你一起，死磕ELK Stack！](https://app.yinxiang.com/shard/s27/res/41703a8f-8250-49ff-b3a7-76eb5e37f15c/qrcode_for_gh_0475cf887cf7_258.jpg)
+![和你一起，死磕ELK Stack！](https://img-blog.csdn.net/20180311124916800?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvd29qaXVzaGl3bzk4Nw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
 
 
 
