@@ -78,13 +78,42 @@
 ##### 46、[Elasticsearch性能测试工具rally深入详解](https://blog.csdn.net/laoyang360/article/details/52176246)
 ##### 47、[esrally性能分析结果图形化展示深入详解](https://blog.csdn.net/laoyang360/article/details/52176045)
 ##### 48、[esrally性能测试原理](https://blog.csdn.net/laoyang360/article/details/52155481)
-##### 49、
 
 #### _2.7 Elasitcsearch安全监控_
-##### 43、
-##### 43、
-##### 43、
-##### 43、
+##### 49、[Elasticsearch6.2.2 X-Pack部署及使用详解](https://blog.csdn.net/laoyang360/article/details/79632579)
+
+### 三、Elasticsearch实战篇
+#### _3.1 Elasticsearch应用场景_
+##### 50、[Elasticsearch的使用场景深入详解](https://blog.csdn.net/laoyang360/article/details/52227541)
+##### 51、[ Elasticsearch全文检索实战小结](https://blog.csdn.net/laoyang360/article/details/77823112)
+#### _3.2 Elasticsearch架构设计_
+##### 52、[ Elasticsearch实战——全文检索架构设计](https://blog.csdn.net/laoyang360/article/details/74090398)
+##### 53、[干货 |《深入理解Elasticsearch》读书笔记](https://blog.csdn.net/laoyang360/article/details/78554610)
+#### _3.3 Elasticsearch项目实战_
+##### 54、[Elasticsearch全文检索系统实现深入详解](https://blog.csdn.net/laoyang360/article/details/75933314)
+##### 55、[ Elasticsearch大文件检索性能提升20倍实践（干货）](https://blog.csdn.net/laoyang360/article/details/78025024)
+##### 56、[刨根问底 | Elasticsearch 5.X集群多节点角色配置深入详解](https://blog.csdn.net/laoyang360/article/details/78290484)
+##### 57、[干货 | Elasticsearch5.X Mapping万能模板](https://blog.csdn.net/laoyang360/article/details/78396928)
+##### 58、[干货 | Elasticsearch 集群健康值红色终极解决方案](https://blog.csdn.net/laoyang360/article/details/78443006)
+##### 59、[ 实战 | Elasticsearch打造知识库检索系统](https://blog.csdn.net/laoyang360/article/details/78703177)
+##### 60、[Elasticsearch实战 | 必要的时候，还得空间换时间!](https://blog.csdn.net/laoyang360/article/details/79515295)
+##### 61、[ Elasticsearch全量数据增量遍历实现原理](https://blog.csdn.net/laoyang360/article/details/79437408)
+##### 62、[ Elasticsearch索引增量统计及定时邮件实现](https://blog.csdn.net/laoyang360/article/details/79427706)
+
+更多干货，持续更新中.....
+
+作者简介：
+> 1、阿里云MVP（http://t.cn/Rnabwgy）;
+2、CSDN博客专家、CSDN2013年、2016年博客征文大赛特等奖得主；
+CSDN博客地址：blog.csdn.net/laoyang360；
+CSDN博客排名：前700，阅读量1500000+；
+其中，《深入详解Elasitcsearch》专栏阅读量500000+；
+3、Elasticsearch中文社区（www.elasticsearch.cn）Elastic日报责任编辑；
+4、程序员、网络工程师、高级工程师（信息系统项目管理师）、计算机应用技术硕士；
+5、理想主义者、终身学习者、终身成长者；
+6、笃信坚持、积累的力量；自1997年——至今20年+持续思考、积累、总结，从未间断；
+7、个人信条：人因为梦想而伟大，机遇永远属于那些有准备、立即行动并坚持到底的人！
+自由不是你想干什么就干什么；而是你不想干什么就有能力不干什么！
 
 
 
