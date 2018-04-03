@@ -45,10 +45,12 @@
 ###### 31、[mongo-connector实现MongoDB与elasticsearch实时同步深入详解](https://blog.csdn.net/laoyang360/article/details/51842822)
 ##### 2.1.3 ES与Kafka同步
 ###### 32、[kafka数据同步Elasticsearch深入详解](https://blog.csdn.net/laoyang360/article/details/78868806)
-
-
 ##### 2.1.3 ES文件同步
+###### 33、[ Elasticsearch批量导入本地Json文件Java实现](https://blog.csdn.net/laoyang360/article/details/75911669)
+###### 34、[logstash实现日志文件同步到elasticsearch深入详解](https://blog.csdn.net/laoyang360/article/details/51842744)
 ##### 2.1.4 ES同步小结
+###### 35、[如何将不同类型数据导入Elaticsearch中？](https://blog.csdn.net/laoyang360/article/details/52304223)
+###### 36、[一张图理清楚关系型/非关系型数据库与Elasticsearch同步](https://blog.csdn.net/laoyang360/article/details/72792865)
 #### _2.2 Elasticsearch检索进阶_
 #### _2.3 Elasitcsearch聚合进阶_
 #### _2.4 Elasticsearch Java API 详解_
