@@ -29,6 +29,7 @@
 
 ### 二、Elasticsearch进阶篇
 #### _2.1 Elasitcsearch数据同步_
+
 ##### 2.1.1 ES与关系型数据库同步
 ###### 21、[logstash-input-jdbc实现mysql 与elasticsearch实时同步深入详解](https://blog.csdn.net/laoyang360/article/details/51747266)
 ###### 22、[elasticsearch-jdbc实现MySQL同步到ElasticSearch深入详解](https://blog.csdn.net/laoyang360/article/details/51694519)
@@ -38,25 +39,52 @@
 ###### 26、[ logstash-input-jdbc实现oracle 与elasticsearch实时同步详解](https://blog.csdn.net/laoyang360/article/details/51824617)
 ###### 27、[logstash一次同步Mysql多张表到ES深入详解](https://blog.csdn.net/laoyang360/article/details/75452953)
 
+
 ##### 2.1.2 ES与非关系型数据库同步
 ###### 28、[ logstash_output_mongodb插件用途及安装详解](https://blog.csdn.net/laoyang360/article/details/65448962)
 ###### 29、[ logstash-output-mongodb实现Mysql到Mongodb数据同步](https://blog.csdn.net/laoyang360/article/details/65449127)
 ###### 30、[logstash-out-mongodb实现elasticsearch到Mongodb的数据同步](https://blog.csdn.net/laoyang360/article/details/65449239)
 ###### 31、[mongo-connector实现MongoDB与elasticsearch实时同步深入详解](https://blog.csdn.net/laoyang360/article/details/51842822)
+
 ##### 2.1.3 ES与Kafka同步
 ###### 32、[kafka数据同步Elasticsearch深入详解](https://blog.csdn.net/laoyang360/article/details/78868806)
-##### 2.1.3 ES文件同步
+
+##### 2.1.4 ES文件同步
 ###### 33、[ Elasticsearch批量导入本地Json文件Java实现](https://blog.csdn.net/laoyang360/article/details/75911669)
 ###### 34、[logstash实现日志文件同步到elasticsearch深入详解](https://blog.csdn.net/laoyang360/article/details/51842744)
-##### 2.1.4 ES同步小结
+
+##### 2.1.5 ES同步小结
 ###### 35、[如何将不同类型数据导入Elaticsearch中？](https://blog.csdn.net/laoyang360/article/details/52304223)
 ###### 36、[一张图理清楚关系型/非关系型数据库与Elasticsearch同步](https://blog.csdn.net/laoyang360/article/details/72792865)
+
 #### _2.2 Elasticsearch检索进阶_
+##### 37、[你必须知道的23个最有用的Elasticseaerch检索技巧](https://blog.csdn.net/laoyang360/article/details/76769208)
+##### 38、[Elasticsearch实战 | match_phrase搜不出来，怎么办？](https://blog.csdn.net/laoyang360/article/details/79249823)
+
 #### _2.3 Elasitcsearch聚合进阶_
+##### 39、[ Elasticsearch聚合深入详解——对比Mysql实现](https://blog.csdn.net/laoyang360/article/details/79048455)
+##### 40、[Elasticsearch聚合后分页深入详解](https://blog.csdn.net/laoyang360/article/details/79112946)
+##### 41、[Elasticsearch聚合优化 | 聚合速度提升5倍](https://blog.csdn.net/laoyang360/article/details/79253294)
+
 #### _2.4 Elasticsearch Java API 详解_
+##### 42、[ Elasticsearch Java API深入详解](https://blog.csdn.net/laoyang360/article/details/77146063)
+##### 43、[Elasticsearch Jest实战深入详解](https://blog.csdn.net/laoyang360/article/details/72793210)
+
 #### _2.5 Elasitcsearch数据迁移_
+##### 44、[Elasticsearch索引迁移的四种方式](https://blog.csdn.net/laoyang360/article/details/65449407)
+
 #### _2.6 Elasticsearch性能测试_
+##### 45、[ Elasticsearch自定义脚本完成性能测试](https://blog.csdn.net/laoyang360/article/details/72231924)
+##### 46、[Elasticsearch性能测试工具rally深入详解](https://blog.csdn.net/laoyang360/article/details/52176246)
+##### 47、[esrally性能分析结果图形化展示深入详解](https://blog.csdn.net/laoyang360/article/details/52176045)
+##### 48、[esrally性能测试原理](https://blog.csdn.net/laoyang360/article/details/52155481)
+##### 49、
+
 #### _2.7 Elasitcsearch安全监控_
+##### 43、
+##### 43、
+##### 43、
+##### 43、
 
 
 
