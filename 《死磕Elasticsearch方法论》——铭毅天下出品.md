@@ -105,15 +105,18 @@
 作者简介：
 > * 1、[阿里云MVP](https://mvp.aliyun.com/mvp/detail/86?spm=5176.8961142.list.22.5c0175d7xZW4dE);
 > * 2、CSDN博客专家、CSDN2013年、2016年博客征文大赛特等奖得主；
-
 > [铭毅天下CSDN博客](blog.csdn.net/laoyang360)；CSDN博客排名：前700，阅读量1500000+；其中，《深入详解Elasitcsearch》专栏阅读量500000+；
-[铭毅天下]公众号作者。
+> [铭毅天下]公众号作者。
+> [死磕Elasticsearch]知识星球发起人。
 > * 3、Elasticsearch中文社区（www.elasticsearch.cn）Elastic日报责任编辑；
 > * 4、程序员、网络工程师、高级工程师（信息系统项目管理师）、计算机应用技术硕士；
 > * 5、理想主义者、终身学习者、终身成长者；
 > * 6、笃信坚持、积累的力量；自1997年——至今20年+持续思考、积累、总结，从未间断；
 > * 7、个人信条：人因为梦想而伟大，机遇永远属于那些有准备、立即行动并坚持到底的人！
 > 自由不是你想干什么就干什么；而是你不想干什么就有能力不干什么！
+
+
+![和你一起，死磕ELK Stack！](https://app.yinxiang.com/shard/s27/res/41703a8f-8250-49ff-b3a7-76eb5e37f15c/qrcode_for_gh_0475cf887cf7_258.jpg)
 
 
 
