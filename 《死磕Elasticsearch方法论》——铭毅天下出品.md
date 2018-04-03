@@ -105,9 +105,9 @@
 作者简介：
 > * 1、[阿里云MVP](https://mvp.aliyun.com/mvp/detail/86?spm=5176.8961142.list.22.5c0175d7xZW4dE);
 > * 2、CSDN博客专家、CSDN2013年、2016年博客征文大赛特等奖得主；
-> [铭毅天下CSDN博客](blog.csdn.net/laoyang360)；
-> CSDN博客排名：前700，阅读量1500000+；
-> 其中，《深入详解Elasitcsearch》专栏阅读量500000+；
+
+> [铭毅天下CSDN博客](blog.csdn.net/laoyang360)；CSDN博客排名：前700，阅读量1500000+；其中，《深入详解Elasitcsearch》专栏阅读量500000+；
+[铭毅天下]公众号作者。
 > * 3、Elasticsearch中文社区（www.elasticsearch.cn）Elastic日报责任编辑；
 > * 4、程序员、网络工程师、高级工程师（信息系统项目管理师）、计算机应用技术硕士；
 > * 5、理想主义者、终身学习者、终身成长者；
