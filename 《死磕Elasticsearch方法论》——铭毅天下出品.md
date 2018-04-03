@@ -4,13 +4,13 @@
 ##### 2、[Elasticsearch增、删、改、查操作深入详解](https://blog.csdn.net/laoyang360/article/details/51931981)
 ##### 3、[Elasticsearch 索引存储深入详解](https://blog.csdn.net/laoyang360/article/details/52166095)
 
-#### 1.2 Elasticsearch集群部署
+_#### 1.2 Elasticsearch集群部署_
 ##### 4、[Elasticsearch安装与测试验证详解](https://blog.csdn.net/laoyang360/article/details/5141709)
 ##### 5、[Elasticsearch windows下一键安装实现深入详解](https://blog.csdn.net/laoyang360/article/details/5190235)
 ##### 6、[Elasticsearch集群部署详解](https://blog.csdn.net/laoyang360/article/details/72850834)
 ##### 7、[Elasticsearch5.4.0(head/kibana/logstash)安装部署深入详解](https://blog.csdn.net/laoyang360/article/details/73368740)
 
-#### 1.3 Elasticsearch 插件安装
+_#### 1.3 Elasticsearch 插件安装_
 ##### 8、[Elasticsearch插件一——-head插件安装详解](https://blog.csdn.net/laoyang360/article/details/51472821)
 ##### 9、[Elasticsearch插件二—— kibana插件安装详解](https://blog.csdn.net/laoyang360/article/details/51472888)
 ##### 10、[Elasticsearch插件三—— Marvel插件安装详解](https://blog.csdn.net/laoyang360/article/details/51472902)
@@ -19,13 +19,43 @@
 ##### 13、[Elasticsearch插件六—— 分词 IK analyzer插件安装详解](https://blog.csdn.net/laoyang360/article/details/51472953)
 ##### 14、[Elasticsearch5.4.0 IK分词插件安装详解](https://blog.csdn.net/laoyang360/article/details/74090357)
 
-#### 1.4 Elasticsearch小试牛刀
+_#### 1.4 Elasticsearch小试牛刀_
 ##### 15、[ES技术团队划重点 | ES5.X，你必须知道的API和相关技巧](https://blog.csdn.net/laoyang360/article/details/77412668)
 ##### 16、[Elasticsearch检索分类深入详解—基础篇](https://blog.csdn.net/laoyang360/article/details/77623013)
 ##### 17、[上线必备 | 高性能ES5.X部署配置清单](https://blog.csdn.net/laoyang360/article/details/77985822)
 ##### 18、[ Elasticsearch究竟要设置多少分片数？](https://blog.csdn.net/laoyang360/article/details/78080602)
 ##### 19、[深究｜Elasticsearch单字段支持的最大字符数?](https://blog.csdn.net/laoyang360/article/details/78207980)
 ##### 20、[Elasticsearch6.X 新类型Join深入详解](https://blog.csdn.net/laoyang360/article/details/79774481)
+
+### 二、Elasticsearch进阶篇
+_#### 2.1 Elasitcsearch数据同步_
+##### 2.1.1 ES与关系型数据库同步
+###### 21、[logstash-input-jdbc实现mysql 与elasticsearch实时同步深入详解](https://blog.csdn.net/laoyang360/article/details/51747266)
+###### 22、[elasticsearch-jdbc实现MySQL同步到ElasticSearch深入详解](https://blog.csdn.net/laoyang360/article/details/51694519)
+###### 23、[go-mysql-elasticsearch实现mysql 与elasticsearch实时同步深入详解](https://blog.csdn.net/laoyang360/article/details/51771483)
+###### 24、[mysql 与elasticsearch实时同步常用插件及优缺点对比](https://blog.csdn.net/laoyang360/article/details/51771621)
+###### 25、[logstash-input-jdbc 同步原理及相关问题解读](https://blog.csdn.net/laoyang360/article/details/51793301)
+###### 26、[ logstash-input-jdbc实现oracle 与elasticsearch实时同步详解](https://blog.csdn.net/laoyang360/article/details/51824617)
+###### 27、[logstash一次同步Mysql多张表到ES深入详解](https://blog.csdn.net/laoyang360/article/details/75452953)
+
+##### 2.1.2 ES与非关系型数据库同步
+###### 28、
+###### 28、
+###### 28、
+###### 28、
+##### 2.1.3 ES与Kafka同步
+###### 28、[kafka数据同步Elasticsearch深入详解](https://blog.csdn.net/laoyang360/article/details/78868806)
+
+
+##### 2.1.3 ES文件同步
+##### 2.1.4 ES同步小结
+_#### 2.2 Elasticsearch检索进阶_
+_#### 2.3 Elasitcsearch聚合进阶_
+_#### 2.4 Elasticsearch Java API 详解_
+_#### 2.5 Elasitcsearch数据迁移_
+_#### 2.6 Elasticsearch性能测试_
+_#### 2.7 Elasitcsearch安全监控_
+
 
 
 
