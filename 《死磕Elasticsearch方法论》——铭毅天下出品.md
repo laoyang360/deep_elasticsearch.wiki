@@ -119,7 +119,7 @@
 > 自由不是你想干什么就干什么；而是你不想干什么就有能力不干什么！
 
 
-![和你一起，死磕ELK Stack！](http://img.blog.csdn.net/20180308060649363?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvd29qaXVzaGl3bzk4Nw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70
+![和你一起，死磕ELK Stack！](http://img.blog.csdn.net/20180308060649363?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvd29qaXVzaGl3bzk4Nw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
 
 
 
