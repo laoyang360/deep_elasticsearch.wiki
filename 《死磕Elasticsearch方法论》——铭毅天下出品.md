@@ -119,7 +119,7 @@
 > 自由不是你想干什么就干什么；而是你不想干什么就有能力不干什么！
 
 
-![和你一起，死磕ELK Stack！](https://mmbiz.qpic.cn/mmbiz_png/mjl8GCpsL9bzL4HCkGvcPWKBT72qJJDd3KiaFUSTAqUPVhIyhyibqTA8VB96DIudF1ptkmQA8jCgVxibEaJLdoNJA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1)
+![和你一起，死磕ELK Stack！](https://mmbiz.qpic.cn/mmbiz_jpg/mjl8GCpsL9bmlVI4UemZSFibAEHu3miaKOPKic0vEmykQ52NibOGeLicegAF1M8RU7wY2W8vgfrUVbZIK5ZIyrh6Chw/0?wx_fmt=jpeg)
 
 
 
