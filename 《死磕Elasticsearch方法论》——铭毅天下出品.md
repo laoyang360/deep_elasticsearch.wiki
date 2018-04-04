@@ -1,3 +1,6 @@
+### 0、授人以渔，少走半年弯路！
+[死磕Elasticsearch学习方法论](https://mp.weixin.qq.com/s/stC_xMP1n3aQ-0ZNAc3eQA)
+
 ### 一、Elasitcsearch基础篇
 #### _1.1 Elasitcsearch基础认知_
 ##### 1、[Elasticsearch学习，请先看这一篇！](https://blog.csdn.net/laoyang360/article/details/52244917)
