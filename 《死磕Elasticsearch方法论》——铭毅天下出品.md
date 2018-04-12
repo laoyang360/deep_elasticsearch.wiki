@@ -102,6 +102,8 @@
 ##### 60、[Elasticsearch实战 | 必要的时候，还得空间换时间!](https://blog.csdn.net/laoyang360/article/details/79515295)
 ##### 61、[ Elasticsearch全量数据增量遍历实现原理](https://blog.csdn.net/laoyang360/article/details/79437408)
 ##### 62、[ Elasticsearch索引增量统计及定时邮件实现](https://blog.csdn.net/laoyang360/article/details/79427706)
+##### 63、[探究 | Elasticsearch CPU高排查思路](https://blog.csdn.net/laoyang360/article/details/79874984)
+##### 64、[ Elasticsearch6.X 去重详解](https://blog.csdn.net/laoyang360/article/details/79905676)
 
 更多干货，持续更新中.....
 
